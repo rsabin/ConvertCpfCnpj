@@ -1,0 +1,8 @@
+Create a C# Windows form project.
+The application must show a single form where the user can select a 'Original File' and 'Destination File', one of two types of transformation 'CPF' or 'CNPJ' and what type of line break 'LF', 'CRLF' or 'Keep Original'. It also have a button with text 'Convert' to start the processing.
+For the 'Original File', the user must select a file within is local computer, etensions allowed are 'txt' or '*'. The original file must exists and if the destination file exists, ask if the user wants to overwrite.
+For the 'Destination File', initialy it suggest the same path and name of 'Original File' plus the '.dest' extension.
+For the transformations:
+- If the user select 'CPF', the application must generate the destination file with each line of the original file, transforming each line in a 11 digits line, filling with '0' to the left when needed. If the original line has more than 11 characters, keep as is.
+- If the user select 'CNPJ', the application must generate the destination file with each line of the original file, transforming each line in a 14 digits line, filling with '0' to the left when needed. If the original line has more than 14 characters, keep as is.
+If the user choose one of the line breaks type, the destination file must be created accordly.
